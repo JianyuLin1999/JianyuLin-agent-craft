@@ -42,6 +42,14 @@
 
 复制 skill 时请复制整个目录，包含配套参考文档和脚本。
 
+### Workflows — 可以重复执行的环境和操作流程
+
+Workflow 不是给 AI 装的"工作说明书",更像一张可以照着走的流程卡。你换电脑、换项目、重建环境时,不用凭记忆重新摸索,按卡片走一遍就能恢复同一套工作方式。
+
+| 名称 | 它替你干啥 |
+|---|---|
+| [`zellij-claude-code`](workflows/zellij-claude-code/README.md) | 给 Claude Code 准备一张更顺手的终端工作台。默认让 Zellij 保持安静,不抢 Claude Code 的输入;需要切窗格、开新窗格、查看历史输出或管理会话时,再用 `Alt` / `Ctrl` 快捷键操作外层 Zellij。里面包含 `config.kdl` 和一键部署脚本 `setup.sh`。 |
+
 ### Knowledge Assets — 几个 skill 共用的"规则手册"
 
 这些不是 skill 本身,而是 skill 引用的**共享规则手册**。把它们单独抽出来,是为了"改一处,所有用到的 skill 同时刷新" — 像剧团的演员手册,不管哪个演员演,都按这份手册说台词。
