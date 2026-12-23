@@ -728,7 +728,7 @@ footer a { color: #c0e5da; }
       <a href="#page">页面形式</a>
       <a href="#causes">形成原因</a>
       <a href="#revision">修改方法</a>
-      <a href="#runtime">Skill 如何运行</a>
+      <a href="#runtime">Skill 结构</a>
       <a href="#quadrant">任务示意图</a>
       <a href="#skill">Skill 文件</a>
     </div>
@@ -748,10 +748,9 @@ footer a { color: #c0e5da; }
       <a href="#causes">问题为何反复出现</a>
       <a href="#revision">修改一篇成品</a>
       <p>附录</p>
-      <a href="#runtime">Skill 的运行流程</a>
+      <a href="#runtime">Skill 的组织结构</a>
       <a href="#quadrant">不同写作任务的差别</a>
-      <a href="#architecture">文件如何按需加载</a>
-      <a href="#skill">完整 Skill 文件包</a>
+      <a href="#skill">完整 Skill 文件</a>
     </aside>
 
     <main id="content">
@@ -1050,11 +1049,13 @@ footer a { color: #c0e5da; }
 
           <ul class="symptom-list">
             <li><strong>连续解释被拆成卡片</strong><span>一条连续解释被切成多个小块，读者需要自行恢复前后关系。</span></li>
+            <li><strong>过程计数做成大字卡片</strong><span>把检索条数、规则数、步骤数等工作量计数放进醒目的数字卡片，真正决定判断的关键指标反而被淹没。</span></li>
+            <li><strong>后台修改痕迹混入正文</strong><span>多轮修改后，正文出现“本版已核实某数据”“已删去原方案”等汇报语句，把面向协作过程的交代留给最终读者。</span></li>
+            <li><strong>未经要求的外壳与凑数章节</strong><span>自行加上版本号、保密抬头、阅读说明，或为凑齐模板补写尚未开展的远期分工、排期和空泛规划。</span></li>
+            <li><strong>固定模具套写各节</strong><span>每节都按“铺垫段—带加粗前缀的等长列表—段末小结”展开，不论内容繁简都切成同样长度。</span></li>
             <li><strong>标签重复标题</strong><span>“入口、路径、层级”等小标题增加了页面层次，却没有增加读者需要的信息。</span></li>
-            <li><strong>颜色没有说明含义</strong><span>颜色暗示严重、成功或确定，正文却没有定义这些状态。</span></li>
-            <li><strong>图表没有突出关系</strong><span>所有内容都被可视化，需要比较的关系没有得到突出。</span></li>
+            <li><strong>颜色与图表脱离关系</strong><span>颜色暗示严重或确定却未定义状态；所有内容都被可视化，真正需要比较的关系没有得到突出。</span></li>
             <li><strong>标题没有具体内容</strong><span>“背景”“分析”“结果”等标题不足以指明本页内容时，需要补充对象或范围。“目录”“术语表”等常规名称可以直接使用。</span></li>
-            <li><strong>首页占用过多空间</strong><span>巨大的标题、口号和制作说明占据首屏，读者迟迟看不到内容。</span></li>
           </ul>
 
           <div class="table-wrap">
@@ -1091,11 +1092,11 @@ footer a { color: #c0e5da; }
             <h3>常见模板容易让文章看起来完整</h3>
             <p>结论预告、否定后转折、三段并列和口号收尾能够迅速形成完整感。模型如果没有根据内容重新选择，整篇文章会保持同一种节奏。</p>
 
-            <h3>写作要求被直接写进成品</h3>
-            <p>收到“说明目的”“先给结论”“分层清楚”等要求后，AI 可能把它们变成“本节将……”或“最重要的是……”等句子。这些要求本应用来选择内容和安排顺序，无需出现在交付正文中。</p>
+            <h3>写作与修改指令被直接写进成品</h3>
+            <p>收到“说明目的”“先给结论”或“核对某项数据、删去旧方案”等要求后，AI 容易把它们变成“本节将……”或“本版已核实并修正……”等句子。指令应体现在定稿的内容取舍与顺序里，不应作为后台汇报留在正文中。</p>
 
-            <h3>宽泛要求容易变成可见装饰</h3>
-            <p>“专业、全面、有深度”没有说明读者和任务。抽象名词、强烈判断、分层标题和大量卡片都能满足表面印象，却未必帮助阅读。</p>
+            <h3>宽泛要求容易变成外壳与装饰</h3>
+            <p>“专业、全面、有深度”没有说明读者和任务。模型为了凑出完整感和工作量，容易自行添加抬头外壳、补写尚未开展的远期分工与排期，或把资料条数放大成首屏数字卡片。</p>
 
             <h3>不同语境的词被拼到同一句话里</h3>
             <p>动作场景可以带来力度，工程词可以显得简洁，抽象名词可以显得正式。几种表达被同时使用时，单个词仍然常见，词语之间的搭配却会偏离当前文章的自然说法。</p>
@@ -1142,19 +1143,22 @@ footer a { color: #c0e5da; }
             <label class="check"><input type="checkbox">建议说明了要解决的问题、限制条件和理由。</label>
             <label class="check"><input type="checkbox">逐句批注能够直接对应原文片段，颜色之外仍有文字标签。</label>
             <label class="check"><input type="checkbox">每个表格和图都表达了一项明确关系。</label>
+            <label class="check"><input type="checkbox">正文只面向最终读者呈现定稿，没有混入核对汇报、修改过程或未经要求的抬头外壳。</label>
+            <label class="check"><input type="checkbox">内容停在当前阶段与实际完成的工作边界内，没有为凑齐模板补写未定分工、远期规划或排期。</label>
+            <label class="check"><input type="checkbox">视觉重点只留给决定判断的关键指标，没有把过程计数做成大字卡片，各节也未套用同一列表模具。</label>
           </div>
         </section>
         <section id="runtime" class="appendix-start">
           <p class="section-label">附录一</p>
-          <h2>Skill 在什么情况下读取其他文件</h2>
-          <p class="intro">主文件适用于所有非虚构写作任务。解释、论文、演示和 AI 指令各有一份补充文件；一项任务符合多种形式时，可以读取多份。含标题的成品在交付前读取检查文件中的“标题检查”；全面检查已有文字时执行全部项目。</p>
+          <h2>Skill 的单文件组织结构</h2>
+          <p class="intro">全部规则收敛在单个 <code>SKILL.md</code> 中，无需按任务跳转外部文件。写作或改写时依次约束内容边界、版面视觉、语言标题与特定载体，交付前在内部完成核对。</p>
 
-          <div class="runtime-flow" aria-label="remove-ai-tone 的运行流程">
-            <div class="flow-step"><strong>读取主文件</strong><span>所有任务使用三组通用要求。</span></div>
-            <div class="flow-step"><strong>查看成品形式</strong><span>解释、论文、演示和 AI 指令读取对应文件。</span></div>
-            <div class="flow-step"><strong>组合所需文件</strong><span>研究答辩等混合任务可以同时读取多份。</span></div>
-            <div class="flow-step"><strong>写作或修改</strong><span>没有对应场景的任务直接使用主文件。</span></div>
-            <div class="flow-step"><strong>交付前检查</strong><span>含标题的成品执行 AUDIT.md 中的标题检查；完整审阅执行全部项目。</span></div>
+          <div class="runtime-flow" aria-label="remove-ai-tone 的组织结构">
+            <div class="flow-step"><strong>内容与边界</strong><span>按读者背景定解释深度，停在当前工作边界内，区分事实、目标与未知。</span></div>
+            <div class="flow-step"><strong>结构与视觉</strong><span>隔离后台修改痕迹与多余外壳，不搞过程计数卡片，打破固定列表模具。</span></div>
+            <div class="flow-step"><strong>语言与标题</strong><span>平实直接陈述，用通行术语与常见搭配，不立虚空靶子，标题客观概括。</span></div>
+            <div class="flow-step"><strong>特定载体</strong><span>按需满足概念排错、学术体例、幻灯片版面或 AI 指令的专门要求。</span></div>
+            <div class="flow-step"><strong>交付前核对</strong><span>内部通读核查标题、定稿纯净度与关键数值编号，核对过程不写入成品。</span></div>
           </div>
         </section>
 
@@ -1196,62 +1200,30 @@ footer a { color: #c0e5da; }
                 <div><strong>成品要完成</strong><span id="sceneGoal">补齐必要背景，让读者理解对象、过程和结论</span></div>
                 <div><strong>特定要求</strong><span id="sceneRules">从读者已有的理解开始；讲清对象为何存在、怎样工作和各部分之间的因果；用具体例子帮助理解</span></div>
                 <div><strong>主要风险</strong><span id="sceneRisk">为了浅白删掉条件，或用持续比方替代真实系统</span></div>
-                <div><strong>加载文件</strong><span id="sceneProfile">profiles/explanation.md</span></div>
+                <div><strong>重点章节</strong><span id="sceneProfile">内容与边界 + 特定载体（概念解释与排错）</span></div>
                 <div><strong>位置说明</strong><span id="sceneWhy">读者需要认识新对象，也需要看到对象之间怎样相互作用</span></div>
               </div>
             </div>
           </div>
         </section>
 
-        <section id="architecture">
-          <p class="section-label">附录三</p>
-          <h2>Skill 文件怎样按需加载</h2>
-          <p class="intro">主文件保存通用要求。四份场景文件只在成品形式相符时读取。含标题的成品在交付前执行标题检查。虚构作品不使用这个 Skill。</p>
-
-          <div class="architecture">
-            <div>
-              <h3>文件结构</h3>
-              <pre class="file-tree">remove-ai-tone/
-├── SKILL.md
-├── AUDIT.md
-└── profiles/
-    ├── academic.md
-    ├── explanation.md
-    ├── instructions.md
-    └── presentation.md</pre>
-            </div>
-            <div>
-              <h3>加载方式</h3>
-              <ul class="load-rule">
-                <li>所有任务使用主文件。</li>
-                <li>成品符合表中的场景时，读取对应文件。</li>
-                <li>一项任务符合多个场景时，读取相应的多个文件。</li>
-                <li>含标题的成品在交付前执行 <code>AUDIT.md</code> 中的“标题检查”；全面检查已有文字时执行全部项目。</li>
-              </ul>
-              <p>研究答辩同时读取 <code>academic.md</code> 和 <code>presentation.md</code>。普通工作邮件无需场景文件；有标题时仍执行标题检查。</p>
-            </div>
-          </div>
-        </section>
-
         <section id="skill">
-          <p class="section-label">附录四</p>
+          <p class="section-label">附录三</p>
           <h2>remove-ai-tone Skill 文件</h2>
-          <p class="intro">页面末尾收录当前 0.9.0 版本的完整文件。可以切换、复制单个文件，也可以一次复制整套内容。GitHub 链接提供版本记录。</p>
+          <p class="intro">页面末尾收录当前 1.2.0 版本的完整单文件，可直接复制使用。GitHub 链接提供版本记录。</p>
 
           <div class="skill-panel">
-            <div class="skill-file-tabs" id="skillFileTabs" role="tablist" aria-label="Skill 文件"></div>
             <div class="skill-toolbar">
               <span id="currentSkillPath">skills/remove-ai-tone/SKILL.md</span>
               <div class="skill-actions">
-                <button type="button" id="copyCurrent">复制当前文件</button>
-                <button type="button" id="copyPackage">复制整套文件</button>
+                <button type="button" id="copyCurrent">复制 SKILL.md</button>
                 <a class="button-link" id="githubCurrent" href="https://github.com/JianyuLin1999/JianyuLin-agent-craft/blob/main/skills/remove-ai-tone/SKILL.md" target="_blank" rel="noreferrer">在 GitHub 查看</a>
                 <a class="button-link" href="https://github.com/JianyuLin1999/JianyuLin-agent-craft/tree/main/skills/remove-ai-tone" target="_blank" rel="noreferrer">打开文件夹</a>
               </div>
             </div>
             <pre><code id="skillCode"></code></pre>
           </div>
-          <p class="copy-status" id="copyStatus" role="status">默认显示主文件。场景文件只在对应任务中加载。</p>
+          <p class="copy-status" id="copyStatus" role="status">单文件完整收录，无附加场景文件。</p>
         </section>
       </article>
     </main>
@@ -1266,123 +1238,51 @@ footer a { color: #c0e5da; }
   <script type="text/plain" class="skill-source" data-path="skills/remove-ai-tone/SKILL.md">---
 name: remove-ai-tone
 description: >
-  让面向读者或 AI 的文字清楚、自然，并保留理解、判断或执行所需的信息。用于写作、改写或
-  审阅说明、报告、论文、演示文稿、邮件、提示词和 Skill；用户指出文字难懂、像 AI 写的、
-  缺少背景或关系不清时也使用。源代码、机器读取的数据、需要逐字保留的原文和虚构作品除外。
+  让面向读者或 AI 的文字清楚、自然、克制，并保留理解、判断或执行所需的信息。用于起草、改写或
+  审阅方案、说明、报告、论文、演示文稿、可视化页面、邮件与批注答复、提示词和 Skill；用户指出内容像
+  AI 做的、有公文腔、过度包装、啰嗦难懂或轻重不分时也使用。源代码、机器读取的数据、需要逐字保留的原文
+  和虚构作品除外。
 metadata:
-  version: 0.9.0
+  version: 1.2.0
   status: active
 ---
 
 # 为读者写清楚
 
-## 让读者看懂
+## 内容与边界
 
-- 默认读者不熟悉。新概念和必要背景在第一次需要时当场讲清。
-- 按读者理解所需的顺序组织内容，不让后文依赖尚未说明的信息。每句话只表达一个主要意思。
-- 解释事实或过程时，按理解需要写清谁做了什么、为什么这样做、产生了什么影响。同一对象始终使用同一个名称，代词必须指向明确。
-- 比方只用于解释局部难点，并说清它与真实对象的对应关系。不要把比方缩成自造的词组、标签或简称，也不要用它代替真实名称。讲清以后，继续使用真实名称。
-- 删除重复和无关内容，保留理解所需的信息。
+- 按读者的已知背景决定解释深度，略过对方熟悉的基础知识和沟通场景中已经自明的信息；读者可能不熟悉且理解当前内容必需的概念、缩写与背景，在第一次使用时当场讲清。
+- 按理解所需的顺序组织内容，不让后文依赖尚未说明的信息。同一对象始终使用同一名称，代词指向明确；比方只用于解释局部难点，说清与真实对象的对应关系后立即恢复使用真实名称，不把比方缩成自造标签或简称。
+- 叙述过程或方案时写清执行者、具体动作和实际影响；只在做法非常规、存在真实取舍或原因影响后续判断时说明理由，不为读者一望即知的常规操作附加“为了确保……”式的目的解释。
+- 内容停在当前任务、推进阶段与实际完成的工作边界内。尚未开展、尚未确定或仅属行业通识的常规要求直接略过，不为凑齐文体模板或追求表面完整而补写空泛章节、远期分工、权益归属、后续规划或无依据的排期。
+- 区分已有依据支撑的事实、当前设定的目标值和尚待验证的未知项。事实与判断须有依据，出处靠近所支持的陈述；不确定的内容如实写明，不把目标或推测写成既定结果。
+- 保留影响判断或执行的全部具体信息（数值、比例、编号、引文标识、前提条件，以及需回应的原话与结论）。同一事实或解释在全文只在一个位置写清；他处确需引用时只给结论或指向，不换套说法重复。
 
-## 使用自然表达
+## 结构与视觉
 
-- 选择普通、直接、自然的说法。读者能够猜懂还不够，整句话应符合常见的语言习惯。
-- 沿用已有名称。不得自行创造概念名、标签、缩写或复合词。确实没有通行名称时，才命名并立即说明。
-- 使用词语的常见含义和常见搭配。不为追求新鲜、力度、简洁或专业感，临时改变词义或拼接少见词组。
-- 不用行话或缩略说法代替具体事实和动作。
-- 不用笼统评价代替具体内容。
-- 自然、克制地陈述内容。不评价自己的表达，也不用空泛的强调、口号或重复总结制造力度。
-- 标题、章节名和栏目名默认客观、精简地概括对应内容。主题名称足以说明内容时，直接使用。
-- 标题可以陈述有材料支持的具体结果；尚无定论的判断放在正文。
-- 不为标题额外添加情绪、悬念、场景或反差，也不写介绍作者、写法或文章安排的元信息。讲解和过渡放在正文或讲稿中。
-- 不强行制造转折；只有内容本身确有转折关系时才使用转折表达。
+- 成稿只面向最终读者呈现定稿内容。除专门撰写变更说明或答复对方见过的旧稿外，正文不留核对汇报、修改过程或回应指令的痕迹（如声明已核实某项、已由旧值改为新值、已删去某原方案）。
+- 不自行添加未经要求的文档外壳（收件方抬头、版本号、保密标识、页眉标语、免责声明），不写介绍作者、写作意图、文章安排或标记用法的导读元信息。
+- 视觉权重与位置匹配信息的真实重要度。只突出直接决定判断、成败或核心差异的关键指标；不把资料条数、规则数、分类维度或步骤数等过程计数做成大字号数字卡片、开篇亮点或汇总看板，无关键定量结论时直接陈述事实。
+- 默认用自然段落和必要的普通列表、表格承载内容，仅在多维横向对比时用表格、确需同屏隔离不同性质信息时用框线，克制使用卡片、提示框、徽章标签、分割线和简单流程图。不按“铺垫段—带加粗前缀的等长列表—段末小结”的固定模具套写各节；条目详略服从实际复杂度，无需前缀即清楚的列表直接成句，写完实质内容即停笔。
 
-## 忠实于事实
+## 语言与标题
 
-- 忠实于实际讨论，不把无人提出的疑问、争议、误解或评价标准写成当前讨论的一部分。
-- 事实和判断要有依据，不确定的地方如实说明。
+- 按作者与读者的真实关系平实陈述。直接以事实、对象或动作做主语，确需区分各方时才用自然的第一人称；除文体规范另有要求外，不用“我方”“本团队”“本方案旨在”等公文自称。非礼仪性沟通不写寒暄、致谢与表态套话。
+- 用普通、直接的陈述句表达，每句话只承载一个主要意思。篇幅精简靠删去铺垫、自问自答的设问、空泛修饰和重复实现，不靠强行缩略词形；不用笼统评价、口号、自我评价或结尾重复总结代替具体内容。
+- 沿用通行名称、标准术语与常见搭配。不自行创造概念名、标签、缩写或复合词（确无通行名称时，命名后立即说明）；不为追求新鲜、力度、干练或专业感而临时改变词义、借用动作比方、使用夸张粗暴的口语动词，或堆叠抽象名词与被动长句。
+- 直接陈述因果、做法和结论，只有内容确有转折时才用转折词。只回应真实存在的问题与约束，不把无人提出的疑问、争议或误解写成讨论的一部分，不通过先否定无人提议的做法来引出正常做法，不在明确数值或结论后附加多余的反面重申，也不在目标或方案旁附加预防性辩解。
+- 标题、章节名和栏目名客观、精简地概括对应内容，主题名称足以说明内容时直接使用。标题可陈述有依据的具体结果，尚无定论的判断放在正文；不为标题添加情绪、悬念、场景或刻意反差，也不用统一句式强凑排比。
 
-## 读取其他文件
+## 特定载体
 
-开始写作前，按下表读取与任务相符的场景文件；符合多项时，读取相应的多个文件。
+- 解释概念或排错时，讲清工作机制与因果链条，使读者能据此推断条件变化后的结果；解析报错或日志时说明现象、原因与影响并区分正常信息、警告与失败；需读者操作时给出下一步动作和完成信号。
+- 撰写学术论文或机构规范文体时，遵循目标期刊、学科或机构的既有体例与引文格式，不把作者对结果的解释写成既定事实。
+- 制作幻灯片或可视化页面时，按现场讲授或独立阅读决定页面留字量；每页聚焦单一主题，靠排列顺序与版面主次直接呈现关系，不把长文缩小分塞进多页卡片；图表保留来源、口径、单位与限制。
+- 编写提示词或规则文档时，只保留会改变默认执行行为的任务边界、判断原则与完成条件，不穷举可由原则覆盖的情形；指令自身采用希望模型延续的表达方式。
 
-| 任务 | 读取 |
-|---|---|
-| 解释概念、报错、日志、命令输出或系统状态 | `profiles/explanation.md` |
-| 写论文、学术报告或同行评审意见 | `profiles/academic.md` |
-| 制作幻灯片、演讲稿或答辩材料 | `profiles/presentation.md` |
-| 编写提示词、Skill 或其他供 AI 执行的指令 | `profiles/instructions.md` |
+## 交付前核对
 
-场景文件对相应任务的要求优先。
-
-新写或改写的成品包含标题时，交付前读取并执行 [AUDIT.md](AUDIT.md) 中的“标题检查”。全面检查已有文字时，执行该文件的全部项目。
-</script>
-  <script type="text/plain" class="skill-source" data-path="skills/remove-ai-tone/AUDIT.md"># 文字检查
-
-全面检查时，执行全部项目；只检查标题时，仅执行“标题检查”。检查过程不写入成品。
-
-## 让读者看懂
-
-- 补上第一次使用却没有说明的新概念和必要背景。
-- 调整内容顺序，使每一部分只依赖前面已经说明的信息。
-- 检查事实或过程的解释，补全理解所需的执行者、目的和影响。统一对象名称，消除指代不明。
-- 找出已经代替真实对象的比方。只保留解释局部难点的部分，并在解释后使用真实名称。
-- 删除重复和无关内容，保留理解所需的信息。
-
-## 使用自然表达
-
-- 将生硬、绕口或需要猜测的句子改成普通说法。
-- 删除没有必要的新名称、标签、缩写和复合词。
-- 改掉临时改变词义的说法、少见搭配、借用具体动作的比方和跨领域行话。
-- 将空泛的强调、口号、自我评价和重复总结改为具体内容。
-- 删除论述中凭空加入的疑问、争议和误解。删去没有真实关系的转折。
-
-## 标题检查
-
-- 单独列出全部标题，包括副标题和栏目名，检查能否准确辨识对应内容。
-- 将介绍作者、写法或文章安排的标题，以及仅用于制造悬念、构建场景或加强语气的表达，改为直接概括内容的标题。
-- 核对结果型标题的依据和范围，将尚无定论的判断移至正文。
-- 通读整组标题，删除为统一句式或节奏而加入的不必要转折、对比和提醒；保留材料本身需要表达的关系。
-
-## 忠实于事实
-
-- 核对每项事实和判断的依据。
-- 将结论限制在现有依据能够支持的范围内，写明仍不确定的内容。
-</script>
-  <script type="text/plain" class="skill-source" data-path="skills/remove-ai-tone/profiles/explanation.md"># 解释和排错
-
-- 根据读者已有的理解和当前问题决定解释深度，只补必要的前置知识。
-- 讲清对象为何存在、怎样工作，以及各部分之间的因果关系。
-- 用具体例子帮助读者理解抽象内容，并说明例子与真实对象怎样对应。
-- 解释应使读者能够复述原理，并据此判断条件变化后的结果。
-- 解释报错或日志时，说清发生了什么、为什么发生、影响什么，并区分正常信息、警告和失败。
-- 需要用户处理时，给出当前下一步和完成信号。
-</script>
-  <script type="text/plain" class="skill-source" data-path="skills/remove-ai-tone/profiles/academic.md"># 学术写作
-
-- 按目标期刊、学科或机构的规范写作。没有指定规范时，采用同领域同类学术材料常见的结构、术语和引文格式。
-- 根据预期读者通常具备的知识决定解释深度。领域内普遍掌握的基础知识可以直接使用；读者可能不熟悉、理解当前内容又需要的概念、方法、变量和缩写，应在第一次使用时说明。
-- 区分已有研究、当前研究的结果、作者对结果的解释和尚未验证的推测。文献引用靠近它所支持的陈述。
-- 保留准确的专业术语。不为显得学术而堆叠抽象名词、被动语态或长句。
-</script>
-  <script type="text/plain" class="skill-source" data-path="skills/remove-ai-tone/profiles/instructions.md"># 提示词和 Skill
-
-- 直接写清任务、输入材料、限制、交付物和完成条件。只保留会改变执行的信息。
-- 使用明确、可执行的动词。只有理由会改变选择或避免误解时，才补充理由。
-- 给出判断原则，不穷举可以由原则处理的情况。只有执行方式确实不同，才增加条件分支。
-- 示例只用于说明难以用规则表达的边界，不增加未写明的要求。
-- 指令本身采用希望 AI 延续的表达方式。
-- 编写 Skill 时，文件开头的 `frontmatter` 说明能力和触发条件。主文件保留每次都需要的要求；其他场景和检查文件在主文件中写明读取条件。
-</script>
-  <script type="text/plain" class="skill-source" data-path="skills/remove-ai-tone/profiles/presentation.md"># 幻灯片和演讲
-
-- 根据成品是现场讲解还是独立阅读，决定页面保留多少解释。独立阅读的版本应包含理解所需的信息。
-- 每页围绕一个明确的主题组织。需要同时呈现的内容，应让读者看出它们之间的关系。
-- 通过页面顺序和内容组织呈现相邻页面的关系，标题不必承担讲解和过渡。
-- 标题应提供足以辨识本页内容的信息。“目录”“术语表”等常规名称可以直接使用。“背景”“分析”“结果”等标题不足以指明本页内容时，补充对象或范围。
-- 只有图形比文字更容易说明关系时才使用图形。卡片、颜色和动画不能代替信息关系。
-- 页面文字应在实际展示环境中清楚可读。不要把完整报告缩小后分放到多页。
-- 数据、图表和引文保留理解所需的来源、口径、单位和限制。
+交付正式文稿或改写稿前，通读全文完成内部核对（核对过程不写入成品）：单独列出全部标题核查是否客观准确且无导读、悬念与强凑排比；核查正文未混入后台修改汇报痕迹、未经要求的外壳、凑模板的未定内容、过程计数卡片或跨段落与答复栏的重复解释；核查精简后未遗漏任何影响判断或执行的具体数值、编号、条件与出处。
 </script>
   <script>
     const scenes = {
@@ -1393,7 +1293,7 @@ metadata:
         goal: "补齐必要背景，让读者理解对象、过程和结论",
         rules: "从读者已有的理解开始；讲清对象为何存在、怎样工作和各部分之间的因果；用具体例子帮助理解",
         risk: "为了浅白删掉条件，或用持续比方替代真实系统",
-        profile: "profiles/explanation.md",
+        profile: "内容与边界 + 特定载体（概念解释与排错）",
         why: "读者需要认识新对象，也需要看到对象之间怎样相互作用"
       },
       popular: {
@@ -1403,7 +1303,7 @@ metadata:
         goal: "解释问题为何存在、研究如何回答、结论受哪些限制",
         rules: "先说明研究要解决的问题；用具体例子解释抽象内容；术语首次出现时说明；证据限制靠近结论",
         risk: "追求生动导致夸张，或把尚未确定的研究写成定论",
-        profile: "profiles/explanation.md",
+        profile: "内容与边界 + 特定载体（概念解释与排错）",
         why: "读者需要较多学科背景；研究问题和主要过程需要展开到可以复述"
       },
       instruction: {
@@ -1413,7 +1313,7 @@ metadata:
         goal: "让读者知道当前状态、下一步动作、完成信号和出错后的处理",
         rules: "步骤按实际操作顺序排列；按钮和页面名称与真实界面一致；条件先于动作；给出可观察的完成标准",
         risk: "解释实现机制过多，或省略前置条件导致读者在中途卡住",
-        profile: "profiles/explanation.md",
+        profile: "内容与边界 + 特定载体（概念解释与排错）",
         why: "读者需要认识页面和状态；步骤按操作顺序展开，不必解释完整实现机制"
       },
       patient: {
@@ -1423,7 +1323,7 @@ metadata:
         goal: "理解选项、获益、风险、不确定性以及需要向专业人员确认的内容",
         rules: "区分群体研究与个人结论；解释数字的实际含义；保留风险和未知；不替代临床判断",
         risk: "为了安慰而弱化风险，或把统计关联直接写成个人预测",
-        profile: "profiles/explanation.md",
+        profile: "内容与边界 + 特定载体（概念解释与排错）",
         why: "读者需要医学背景，也需要看清选项、获益、风险和判断过程之间的关系"
       },
       teachingPpt: {
@@ -1433,7 +1333,7 @@ metadata:
         goal: "让每页完成一个概念步骤，并在整场结束后形成可复述结构",
         rules: "标题概括每页内容；图承担关系；讲稿承担展开；独立阅读版本补足上下文",
         risk: "把教材段落切成页面，或一页同时承载多个概念跳跃",
-        profile: "profiles/presentation.md + profiles/explanation.md",
+        profile: "结构与视觉 + 特定载体（幻灯片与可视化、概念解释）",
         why: "学生需要逐步补齐前置知识，并沿课程顺序建立完整理解"
       },
       email: {
@@ -1443,7 +1343,7 @@ metadata:
         goal: "确认当前情况、所需动作、责任人和时间",
         rules: "来意尽早出现；事实和请求分开；点名责任人、交付物、截止时间和依赖",
         risk: "礼貌铺垫淹没请求，或用“尽快、相关人员”留下执行空白",
-        profile: "SKILL.md",
+        profile: "通用规则（内容与边界、结构与视觉、语言与标题）",
         why: "同事通常共享项目背景；短邮件只需交代当前事实、请求和完成条件"
       },
       prompt: {
@@ -1453,18 +1353,18 @@ metadata:
         goal: "让 AI 明确任务、输入、边界、交付物和完成条件",
         rules: "直接写可执行要求；目标先于格式；只保留会改变执行的背景；缺少关键信息时再提问",
         risk: "用大段来龙去脉淹没要求，或堆叠抽象形容词却没有可检查的完成标准",
-        profile: "profiles/instructions.md",
+        profile: "内容与边界 + 特定载体（提示词与规则文档）",
         why: "AI 熟悉常见指令形式，但需要当前任务的目标和限制；执行过程只在确有必要时规定"
       },
       skill: {
         title: "写可复用的 Skill",
         position: "背景需求较少 · 过程展开中等",
         reader: "需要判断何时加载，并长期重复执行这些要求的 AI",
-        goal: "稳定触发正确能力，并按场景加载最少且足够的执行规则",
-        rules: "frontmatter 写清触发条件；主文件保持精简；低频规则按需加载；高风险动作写明验证和停止条件",
-        risk: "把设计讨论写进主提示词，或把所有场景要求一次加载造成冲突和噪音",
-        profile: "profiles/instructions.md",
-        why: "AI 熟悉 Skill 结构；正文只需写清读取条件、必要步骤和停止条件"
+        goal: "稳定触发正确能力，并纳入会改变默认行为的执行规则",
+        rules: "frontmatter 写清触发条件；单文件保留高密度判断原则，不穷举可由原则覆盖的情形；指令自身遵循相同表达标准",
+        risk: "把设计讨论写进主提示词，或拆出过多低价值附属文件增加读取负担",
+        profile: "内容与边界 + 特定载体（提示词与规则文档）",
+        why: "AI 熟悉 Skill 结构；正文只需写清任务边界、判断原则和完成条件"
       },
       decisionPpt: {
         title: "给管理者做决策汇报",
@@ -1473,7 +1373,7 @@ metadata:
         goal: "在有限时间内看清现状、选择、依据、代价和推荐",
         rules: "每页围绕明确主题；标题概括内容，未定判断放正文；图表承担比较；附录保留核查细节",
         risk: "把报告压成小字，或只给推荐而隐藏失效条件",
-        profile: "profiles/presentation.md",
+        profile: "结构与视觉 + 特定载体（幻灯片与可视化页面）",
         why: "管理者了解部分项目背景；汇报需要讲清选择依据、代价和失效条件，不必复述完整工作过程"
       },
       investigation: {
@@ -1483,7 +1383,7 @@ metadata:
         goal: "理解系统原本怎样工作、为什么采取这些动作、异常从哪里开始，以及证据支持什么",
         rules: "内部名称首次出现时解释作用；先讲正常流程；按时间展开异常；写清动作动机、因果和证据边界",
         risk: "把熟悉产品误当成熟悉实现，直接堆入模块名称、日志结论和未经解释的根因",
-        profile: "profiles/explanation.md",
+        profile: "内容与边界 + 特定载体（概念解释与排错）",
         why: "负责人没有参与实现，需要同时补齐代码背景、正常流程、动作动机和完整异常链"
       },
       paper: {
@@ -1493,7 +1393,7 @@ metadata:
         goal: "准确呈现研究问题、方法、结果、解释和限制",
         rules: "保留领域术语；当前研究独有定义仍需介绍；结果与讨论分工；主张和证据强度一致",
         risk: "为显得学术而堆抽象名词，或把统计显著写成临床重要",
-        profile: "profiles/academic.md",
+        profile: "内容与边界 + 特定载体（学术与机构规范文体）",
         why: "同行掌握领域基础知识；当前研究的问题、独有定义、方法、结果和论证仍需完整呈现"
       },
       defense: {
@@ -1503,7 +1403,7 @@ metadata:
         goal: "在口头交流中清楚陈述主张、依据、限制和对质疑的回应",
         rules: "答案先回应问题；术语按共同体惯例；区分数据结果和解释；承认未覆盖范围",
         risk: "用强硬语气掩盖未知，或重复准备稿而没有回答现场问题",
-        profile: "profiles/presentation.md + profiles/academic.md",
+        profile: "特定载体（幻灯片与可视化、学术规范文体）",
         why: "评审熟悉学科基础；当前研究的主张、依据、限制和回答理由仍需展开"
       },
       meeting: {
@@ -1513,7 +1413,7 @@ metadata:
         goal: "确认任务、负责人、截止时间和依赖",
         rules: "每项任务使用明确动词；点名负责人和交付物；写出截止时间与前置依赖",
         risk: "重复会议讨论，或只写“跟进、推进”等无法检查的动作",
-        profile: "SKILL.md",
+        profile: "通用规则（内容与边界、结构与视觉、语言与标题）",
         why: "参与者共享背景，只需记录已经确定的行动"
       },
       overview: {
@@ -1523,7 +1423,7 @@ metadata:
         goal: "让新成员认识项目目标、主要对象、当前状态和自己的工作位置",
         rules: "先说明项目解决什么问题；内部名称首次出现时解释；只介绍理解当前工作需要的流程",
         risk: "把完整历史和架构一次写入，或只列名称不说明关系",
-        profile: "profiles/explanation.md",
+        profile: "内容与边界 + 特定载体（概念解释与排错）",
         why: "新成员需要较多项目背景，但暂时不需要完整工作过程"
       },
       incidentNotice: {
@@ -1533,7 +1433,7 @@ metadata:
         goal: "说明发生了什么、影响哪些功能、用户现在要做什么以及何时更新",
         rules: "先写可见影响；说明当前处理状态和用户动作；未知原因如实标明",
         risk: "堆入内部模块和排查过程，或只说正在处理而不说明用户影响",
-        profile: "profiles/explanation.md",
+        profile: "内容与边界 + 特定载体（概念解释与排错）",
         why: "用户需要理解影响和应对方法，不需要阅读完整根因链"
       }
     };
@@ -1563,45 +1463,19 @@ metadata:
       });
     });
 
-    const fileSources = Array.from(document.querySelectorAll(".skill-source")).map((node) => ({
-      path: node.dataset.path,
-      content: node.textContent.trim()
-    }));
-    const fileTabs = document.getElementById("skillFileTabs");
+    const sourceNode = document.querySelector(".skill-source");
+    const currentFile = {
+      path: sourceNode.dataset.path,
+      content: sourceNode.textContent.trim()
+    };
     const codeView = document.getElementById("skillCode");
     const pathView = document.getElementById("currentSkillPath");
     const githubCurrent = document.getElementById("githubCurrent");
     const copyStatus = document.getElementById("copyStatus");
-    let currentFile = fileSources[0];
 
-    function shortName(path) {
-      return path.replace("skills/remove-ai-tone/", "");
-    }
-
-    function showFile(file, button) {
-      currentFile = file;
-      codeView.textContent = file.content;
-      pathView.textContent = file.path;
-      githubCurrent.href = "https://github.com/JianyuLin1999/JianyuLin-agent-craft/blob/main/" + file.path;
-      document.querySelectorAll("#skillFileTabs button").forEach((item) => {
-        const active = item === button;
-        item.classList.toggle("active", active);
-        item.setAttribute("aria-selected", active ? "true" : "false");
-      });
-      copyStatus.textContent = "当前显示 " + shortName(file.path) + "。";
-    }
-
-    fileSources.forEach((file, index) => {
-      const button = document.createElement("button");
-      button.type = "button";
-      button.role = "tab";
-      button.textContent = shortName(file.path);
-      button.setAttribute("aria-selected", index === 0 ? "true" : "false");
-      if (index === 0) button.classList.add("active");
-      button.addEventListener("click", () => showFile(file, button));
-      fileTabs.appendChild(button);
-    });
-    showFile(fileSources[0], fileTabs.querySelector("button"));
+    codeView.textContent = currentFile.content;
+    pathView.textContent = currentFile.path;
+    githubCurrent.href = "https://github.com/JianyuLin1999/JianyuLin-agent-craft/blob/main/" + currentFile.path;
 
     async function copyText(text) {
       if (navigator.clipboard && window.isSecureContext) {
@@ -1623,21 +1497,9 @@ metadata:
     document.getElementById("copyCurrent").addEventListener("click", async () => {
       try {
         await copyText(currentFile.content);
-        copyStatus.textContent = "已复制 " + shortName(currentFile.path) + "。";
+        copyStatus.textContent = "已复制 SKILL.md。";
       } catch (error) {
         copyStatus.textContent = "浏览器没有允许自动复制。请在代码区域内全选后复制。";
-      }
-    });
-
-    document.getElementById("copyPackage").addEventListener("click", async () => {
-      const combined = fileSources
-        .map((file) => "===== " + file.path + " =====\n" + file.content)
-        .join("\n\n");
-      try {
-        await copyText(combined);
-        copyStatus.textContent = "已复制全部 " + fileSources.length + " 个文件。";
-      } catch (error) {
-        copyStatus.textContent = "浏览器没有允许自动复制。可以逐个切换文件后复制。";
       }
     });
 

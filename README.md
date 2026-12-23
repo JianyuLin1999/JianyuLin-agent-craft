@@ -32,7 +32,7 @@
 | 名称 | 用途 |
 |---|---|
 | [`easy-grill-zh`](skills/easy-grill-zh/SKILL.md) | 用中文白话逐步追问计划，把需要技术背景的问题转成能凭直觉回答的问题。 |
-| [`remove-ai-tone`](skills/remove-ai-tone/SKILL.md) | 让文字清楚、自然，保留理解和执行所需的信息。另有[详细说明](docs/remove-ai-tone-guide.html)。 |
+| [`remove-ai-tone`](skills/remove-ai-tone/SKILL.md) | 让文字清楚、自然、克制，保留理解、判断或执行所需的信息。另有[详细说明](docs/remove-ai-tone-guide.html)。 |
 | [`pr-review`](skills/pr-review/SKILL.md) | 审查 GitHub PR，解释改动、问题和处理建议。 |
 | [`issue-capture`](skills/issue-capture/SKILL.md) | 快速把想法记成占位 issue；所需规则和脚本随 skill 一起提供。 |
 | [`write-a-prd`](skills/write-a-prd/SKILL.md) | 通过访谈、代码调研和模块设计形成产品需求文档，并提交为 GitHub issue。 |
